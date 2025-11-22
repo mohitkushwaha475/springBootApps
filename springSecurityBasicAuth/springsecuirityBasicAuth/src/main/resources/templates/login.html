@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Insert Html here</title>
+</head>
+<body>
+<center>
+
+<div th:if="${param.error}" style="color: red">
+Login Failed check username/Password
+</div>
+
+<div th:if="${param.logout}" style="color: green">
+Loggedout Succfully
+</div>
+
+<h1>Spring Security with some login form</h1>
+<form method="post" th:action="@{/login}">
+ UserName<input type="text" name="username">
+ </br>
+ Password<input type="password" name="password">
+  </br>
+  <input type="submit">
+</form>
+</center>
+</body>
+</html>
